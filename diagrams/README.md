@@ -1,0 +1,1 @@
+# Diagrams\n\nPer-repo structure SVGs + branch-flows.svg. Chinese labels; key control names kept in English.\n

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>方向 02｜作品集展示网页 / 可点击交互原型半标品套餐</title>
+<meta name="description" content="固定范围的作品集网页与可点击原型半标品：深度需求、AI层级工作流、GitHub研究、范围计算器、风险与验证。"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+  <div class="brand">SIDEBIZ <span>02</span> · 作品集半标品工作室</div>
+  <div class="nav-links">
+    <a href="#brief">深度需求</a>
+    <a href="#ai-tiers">AI层级</a>
+    <a href="#calc">范围计算器</a>
+    <a href="#github">GitHub研究</a>
+    <a href="#principles">7问</a>
+    <a href="#100x">100×分析</a>
+    <a href="#risks">风险</a>
+    <a href="#models">思维模型</a>
+    <a href="#iters">5轮去AI味</a>
+    <a href="#verify">价值验证</a>
+  </div>
+</div></nav>
+
+<header class="hero wrap">
+  <div>
+    <div class="kicker">副业方向 02 · 强邻近证据 · 检索日 2026-12-16</div>
+    <h1>把「能点开的作品集」做成固定范围的半标品生产线</h1>
+    <p class="lead">面向求职设计师、产品经理、独立开发者与小团队。不是更大篇幅的方案，而是更深的一手证据、范围冻结、可点击验收与可验证上线。</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#calc">打开范围计算器</a>
+      <a class="btn btn-ghost" href="report.md">打开完整长文报告</a>
+    </div>
+    <div class="meta-chips">
+      <span class="chip">邻近证据：闲鱼「阿里程序员」全店卖出 10,797（1年，≠单品销量）</span>
+      <span class="chip">平台：闲鱼 2026H1 AI 编程与建站订单同比 +1732%</span>
+      <span class="chip">缺口：作品集网页垂直细分尚无单独成交样本</span>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <img id="img-hero" src="assets/hero-desk-sm.jpg" alt="作品集半标品工作室桌面示意"/>
+    <div class="floating-card">
+      <strong>先冻边界，再谈好看</strong>
+      <span>页数 · 交互深度 · 修改轮次 · 验收脚本</span>
+    </div>
+  </div>
+</header>
+
+<section id="evidence" class="wrap">
+  <h2>证据看板（严格口径）</h2>
+  <p class="sub">来源：本地 `sidebiz_paid_cases`（30_direction_task_briefs.md 约 97–147 行、scenario_problem_map.md、final_report.md）。闲鱼「卖出 N 件」= 全店累计；小红书「累计已售」= 第三方榜单口径，≠月销/收入。</p>
+  <div class="grid-4">
+    <div class="card"><div class="stat">10,797<small>闲鱼邻近店「网站定制」全店卖出（1年）</small></div></div>
+    <div class="card"><div class="stat">99%<small>该店好评率（截图核验口径）</small></div></div>
+    <div class="card"><div class="stat">+1732%<small>AI 编程与建站订单同比（平台口径）</small></div></div>
+    <div class="card"><div class="stat">未知<small>作品集网页垂直成交样本</small></div></div>
+  </div>
+  <div class="grid-2" style="margin-top:14px">
+    <div class="card">
+      <h4>已知证据</h4>
+      <ul class="list-tight">
+        <li>闲鱼店「阿里程序员」网站定制开发：来闲鱼 1 年，全店卖出 10,797，好评率 99%。</li>
+        <li>闲鱼 2026 上半年 AI 服务 981.6 万单；AI 卖家月均成交额仅 897 元（说明均值低、波动大）。</li>
+        <li>媒体样本：外包/外贸站曾连续两月无新单。</li>
+        <li>邻近：设计读心术「体验/ui/交互/作品集设计服务」399 元 / 榜单已售 41（未核开店时长）。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>待验缺口（不可装作已知）</h4>
+      <ul class="list-tight">
+        <li>「作品集展示网页」垂直细分没有单独成交样本。</li>
+        <li>买家愿为固定套餐付多少、改稿纠纷比例未知。</li>
+        <li>相对免费建站工具（可画/Framer 试用等）的付费理由需用询价话术验证。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="brief" class="wrap">
+  <h2>第一件事：顶尖专家四问 + 重写需求</h2>
+  <p class="sub">先满足深度标准，再重写方向 02 需求——不是把原文写得更长。</p>
+  <div class="grid-2">
+    <div class="card">
+      <h4>① 专家会做、你没要求的事</h4>
+      <ul class="list-tight">
+        <li>把「作品集网页」拆成可计价模块，并写死防返工边界。</li>
+        <li>建立交付 Eval：主路径可点、375px 可用、axe critical=0。</li>
+        <li>先做范围冻结会议纪要，再开工；把增补单模板化。</li>
+        <li>准备自己作品的可点 Demo，而不是概念稿。</li>
+        <li>售后自助：30 秒改字/换图说明，减少私聊成本。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>② 一手素材（非二手总结）</h4>
+      <ul class="list-tight">
+        <li>客户原始简历 PDF、项目导出、Figma 源文件权限。</li>
+        <li>目标岗位 JD 原文与投递截止时间。</li>
+        <li>竞品作品集 URL 的可点击路径录屏。</li>
+        <li>闲鱼/小红书咨询话术原文与拒单原因。</li>
+        <li>真实设备截图：对方手机打开失败案例。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>③ 方法与专业工具</h4>
+      <ul class="list-tight">
+        <li>方法：任务分析、范围冻结、信息架构、可用性走查、a11y 审计、对抗评审。</li>
+        <li>设计：Figma；实现：Astro/静态 HTML；原型：Storybook 或可点状态机。</li>
+        <li>Agent：OpenHands / Aider / Figma-Context-MCP / Dify / LangGraph。</li>
+        <li>验证：Playwright + axe-core / pa11y；评测：Promptfoo。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>④ 客观依据（不靠你我互夸）</h4>
+      <ul class="list-tight">
+        <li>可复现：同一脱敏 Brief → 固定环境出可点站点。</li>
+        <li>外部指标：7 日询盘、下单、退款、修改分钟数。</li>
+        <li>自动化报告：Playwright 轨迹 + axe JSON。</li>
+        <li>陌生访客按说明 3 分钟找到指定案例页成功率。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout" style="margin-top:14px">
+    <strong>重写后的需求：</strong>在 7 天内，用一手咨询话术与 1 套自有案例素材，交付「固定范围半标品」：单页或 3–5 页可点击作品集网页（含状态切换）、范围冻结清单、2 轮修改、移动端与 a11y 自检报告、GitHub Pages 演示。通过标准：主路径可点；375px 可用；axe critical=0；修改边界书面化。禁止编造成交量；价格仅建议值。
+  </div>
+</section>
+
+<section id="ai-tiers" class="wrap">
+  <h2>第二件事：年薪层级 AI 工作流（方向 02）</h2>
+  <p class="sub">核心区分：不是谁 prompt 写得好，而是谁定义评价标准、谁掌握验证回路、谁控制目标函数。</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>层级</th><th>AI 角色</th><th>人的核心</th><th>方向 02 立刻可做</th></tr></thead>
+      <tbody>
+        <tr><td>30–80w</td><td>效率放大器</td><td>定框架/验收/排坑</td><td>IA 初稿、组件填充、FAQ、对照检查清单自查</td></tr>
+        <tr><td>100–300w</td><td>自动化实验台</td><td>假说与失败解读</td><td>多模板消融、LLM-as-judge 打分、自动 a11y 回归</td></tr>
+        <tr><td>500w–千万</td><td>红队 / 新标尺</td><td>定义问题与资源</td><td>发明「零培训找到案例页率」等新 Benchmark，对抗客户越界话术</td></tr>
+        <tr><td>上亿</td><td>决策沙盘</td><td>下注路线</td><td>推演：模板库走量 vs 高客单定制工作室 vs 工具化产品</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid-3" style="margin-top:14px">
+    <div class="card"><h4>立刻产生价值</h4><p class="sub">用计算器冻范围 + 自有 Demo 录屏，把询价从「多少钱做网站」变成「你要哪几块模块」。</p></div>
+    <div class="card"><h4>AI 工作流</h4><p class="sub">素材入库 → 范围冻结 Agent → IA/页面生成 → Playwright/axe → 人工终检。失败进超时/退回分支。</p></div>
+    <div class="card"><h4>护城河</h4><p class="sub">不是又一个作品集模板，而是边界话术 + Eval 脚本 + 增补单机制 + 垂直案例库（游戏交互→HMI）。</p></div>
+  </div>
+</section>
+
+<section id="calc" class="wrap">
+  <h2>半标品套餐范围计算器 / 边界冻结器</h2>
+  <p class="sub">勾选模块，实时看交付清单、建议工期与防返工边界。价格为<strong>建议值</strong>，不是已验证市场成交价。</p>
+  <div class="calc">
+    <fieldset id="calc-controls"><legend>勾选交付模块</legend></fieldset>
+    <div class="card calc-out">
+      <h4>实时交付清单</h4>
+      <ul id="calc-list"></ul>
+      <div class="price" id="calc-price">—</div>
+      <div id="calc-days" class="sub"></div>
+      <div class="boundary" id="calc-boundary"></div>
+      <img id="img-scope" src="assets/scope-cards-sm.jpg" alt="范围边界卡片示意" style="margin-top:12px"/>
+    </div>
+  </div>
+</section>
+
+<section id="github" class="wrap">
+  <h2>第三件事：GitHub 自动化工作台研究</h2>
+  <p class="sub">统一样题：输入客户原始简历/项目 PDF + 3 套案例素材 → 本地客户端协同远程大模型 + 本地模型 + 多智能体 → 范围冻结、IA、可点击原型/网页、移动端与 a11y 自检 → 交付包。评分：业务适配 40% / 本地远程协同 30% / 运行追踪恢复 20% / 维护许可 10%。检索日 2026-12-16。纳入 <strong>18</strong> 个经 listCommits 核验仓库（宁缺毋滥）。</p>
+  <div class="meta-chips">
+    <span class="chip">查询词：portfolio generator、Figma-Context-MCP、OpenHands、onlook、Playwright axe、Astro portfolio、CodeMachine、Storybook…</span>
+    <span class="chip">工具：user-github-xai searchRepositories + listCommits + WebSearch</span>
+    <span class="chip">Top3 状态：源码/文档可见 · 本环境实测受限（缺长跑 API Key/Docker 联调预算）</span>
+  </div>
+  <div class="table-wrap" style="margin-top:14px;max-height:520px">
+    <table>
+      <thead><tr><th>排名</th><th>仓库</th><th>Stars</th><th>四维分</th><th>核心机制</th><th>状态</th><th></th></tr></thead>
+      <tbody id="repo-tbody"></tbody>
+    </table>
+  </div>
+  <div id="repo-detail" class="card" style="margin-top:14px"></div>
+
+  <h3>三条分支总图（可切换）</h3>
+  <div class="tabs branch-tabs">
+    <button class="tab active" data-branch="branch-a">正常执行</button>
+    <button class="tab" data-branch="branch-b">模型超时</button>
+    <button class="tab" data-branch="branch-c">人工退回</button>
+    <button class="tab" data-branch="branch-all">总览 SVG</button>
+  </div>
+  <div id="branch-a" class="branch-panel active card">
+    <p><strong>Normal：</strong>Brief 入库 → Scope Freeze → IA/页面生成 → 可点击接线 → Playwright+axe → Delivery Zip。通过：主路径可点且 critical=0。</p>
+  </div>
+  <div id="branch-b" class="branch-panel card">
+    <p><strong>Timeout：</strong>生成超时 → 耐久队列重试 → Checkpointer 恢复 → 降级模板骨架 → 标注未完成段 → 人工补齐。通过：无静默失败。</p>
+  </div>
+  <div id="branch-c" class="branch-panel card">
+    <p><strong>Reject：</strong>客户越界 → 对照冻结清单 → 增补报价 → 不改已验收路径 → 新范围重冻。通过：边界不被冲垮。</p>
+  </div>
+  <div id="branch-all" class="branch-panel">
+    <div class="diagram-frame"><object data="diagrams/branch-flows.svg" type="image/svg+xml">branch flows</object></div>
+  </div>
+  <div class="callout" style="margin-top:12px"><strong>最值得移植的机制：</strong>范围冻结门 + 耐久检查点（LangGraph / Trigger.dev 一类）——支撑生成→验收→超时恢复→越界退回。</div>
+  <img id="img-delivery" src="assets/delivery-pipeline-sm.jpg" alt="交付流水线示意" style="margin-top:14px"/>
+</section>
+
+<section id="principles" class="wrap">
+  <h2>第四件事：第一性原理 7 问</h2>
+  <div class="two-col-text">
+    <div class="card">
+      <h4>1. 惯例 vs 真理</h4>
+      <p class="sub">照搬：整站定制报价、按天计费、无限改稿口头承诺。习惯而非真理：作品集必须是多页炫技站。客观约束：对方要在面试前打开并点到关键交互。</p>
+      <h4>2. 基础单元与溢价</h4>
+      <p class="sub">单元：页面模块、可点击状态、部署、修改轮次。成本：模板复用后边际成本低。溢价：垂直叙事（游戏→HMI）、当天加急、越界协调。</p>
+      <h4>3. 需求归属</h4>
+      <p class="sub">原始问题是「展示交互过程」，不是「拥有一个很炫的站」。可删：无边界动效、假 SEO。先冻范围再提速上工具。</p>
+    </div>
+    <div class="card">
+      <h4>4. 极大规模</h4>
+      <p class="sub">若订单极大，问题仍在：范围与验收。从零会做：模板骨架 + 配置化内容 + 自动验收，而非人手每单从空白 Figma 开始。</p>
+      <h4>5. 护城河</h4>
+      <p class="sub">静态资源（一套模板）易抄；迭代的是冻结话术、Eval、垂直案例与交付节奏。</p>
+      <h4>6–7. 目标 / 砍冗余 / 危机</h4>
+      <p class="sub">先创造可验证交付价值再谈规模。最坏：连续无单+改稿纠纷。砍 30%：不做全栈外包、不做无截止打磨。危机：只保留套餐 A Demo + 询价表。</p>
+    </div>
+  </div>
+  <div class="callout" style="margin-top:12px"><strong>结论与行动：</strong>7 天内上线自有可点 Demo + 闲鱼草稿；成功线=有效询价≥3；止损=0 询价则缩套餐或改话术。主线仍服务 HMI 转型作品集，不新开无关项目。</div>
+</section>
+
+<section id="100x" class="wrap">
+  <h2>第六件事：100× 能力提升分析（暂不改代码）</h2>
+  <p class="sub">基于本站真实构建结果的第一性原理审视。目标：不增加资源、不牺牲正确性/稳定性/可维护性，寻找交付流水线真正极限。</p>
+  <div class="grid-3">
+    <div class="card"><div class="stat">~单页应用<small>index + css + app + 18 SVG</small></div><p class="sub">DOM 以表格与计算器为主；无框架运行时。证据：本地文件结构。</p></div>
+    <div class="card"><div class="stat">瓶颈在交付<small>非浏览器 FPS</small></div><p class="sub">人日耗在沟通、素材清洗、越界协调。100×应打在「单均人工分钟」。</p></div>
+    <div class="card"><div class="stat">杠杆 1<small>配置化骨架</small></div><p class="sub">内容 JSON/MD → 静态生成；人只审差异。验证：同 Brief 二次生成人工改动&lt;15分钟。</p></div>
+  </div>
+  <div class="table-wrap" style="margin-top:14px">
+    <table>
+      <thead><tr><th>杠杆</th><th>机制</th><th>预期收益（推断）</th><th>验证方法</th></tr></thead>
+      <tbody>
+        <tr><td>范围冻结门</td><td>下单前强制模块勾选</td><td>减少 50%+ 返工对话</td><td>对比冻结前后修改轮次</td></tr>
+        <tr><td>自动验收</td><td>Playwright+axe 门禁</td><td>人工点检降至抽检</td><td>缺陷逃逸率</td></tr>
+        <tr><td>模板+Agent</td><td>骨架填充而非从零生成</td><td>首稿时间数量级下降</td><td>同 Brief 计时 A/B</td></tr>
+        <tr><td>超时恢复</td><td>Checkpointer/耐久任务</td><td>失败单可续跑</td><td>静默失败次数=0</td></tr>
+        <tr><td>增补单产品化</td><td>越界自动报价</td><td>纠纷↓ 客单↑</td><td>增补成交率</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">本项按任务要求<strong>暂时不修改</strong>已构建站点代码；方案仅分析。</p>
+</section>
+
+<section id="risks" class="wrap">
+  <h2>第七件事：20 项风险规避（贴合方向 02 + HMI 主线）</h2>
+  <div class="table-wrap" style="max-height:480px">
+    <table>
+      <thead><tr><th>#</th><th>风险</th><th>检测信号</th><th>规避动作（方向 02）</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>信息过载瘫痪</td><td>连续刷岗位/竞品站</td><td>只在有具体询价或投递时搜；日常改 Demo</td></tr>
+        <tr><td>2</td><td>完美主义陷阱</td><td>Demo 无截止日期</td><td>本周必须发出可点 Demo，够用版优先</td></tr>
+        <tr><td>3</td><td>城市过度优化</td><td>只分析不成交</td><td>副业线上交付，与城市并行不互相阻塞</td></tr>
+        <tr><td>4</td><td>薪酬锚定过高</td><td>拒一切低价验证单</td><td>允许 1–2 单低价换评价与流程数据</td></tr>
+        <tr><td>5</td><td>沉没成本绑游戏</td><td>Demo 先讲游戏身份</td><td>标题先写「作品集可点展示」，游戏经验放迁移段</td></tr>
+        <tr><td>6</td><td>全有全无</td><td>非理想单不做</td><td>半标品套餐本身就是中间态产品</td></tr>
+        <tr><td>7</td><td>工具跳跃</td><td>又换建站栈</td><td>本月固定 Astro/静态 HTML + 一套验收脚本</td></tr>
+        <tr><td>8</td><td>确认偏误</td><td>只收集成功店</td><td>记录「连续无单」媒体样本与月均 897 元口径</td></tr>
+        <tr><td>9</td><td>并行分散</td><td>同时开多个副业站</td><td>按总控队列：本方向完成再切 03</td></tr>
+        <tr><td>10</td><td>外部验证依赖</td><td>等感觉准备好</td><td>用询价数/下单数作周指标</td></tr>
+        <tr><td>11</td><td>年龄焦虑</td><td>用「是否晚了」衡量</td><td>用 90 天投递+副业验证双指标</td></tr>
+        <tr><td>12</td><td>低估量产流程</td><td>Demo 无约束描述</td><td>案例页写清页数/修改轮次/硬件约束</td></tr>
+        <tr><td>13</td><td>FOMO</td><td>新 AI 建站工具就追</td><td>先问是否优于当前主线</td></tr>
+        <tr><td>14</td><td>短长期错位</td><td>只做能立刻炫的视觉</td><td>每天保留边界话术/验收脚本等「不可见进度」</td></tr>
+        <tr><td>15</td><td>自我叙事固化</td><td>「游戏转 HMI 尝试」</td><td>叙事改为「如何让面试官点到决策过程」</td></tr>
+        <tr><td>16</td><td>准备伪装</td><td>不断改未上架</td><td>Demo+上架草稿完成=开始收集询价</td></tr>
+        <tr><td>17</td><td>比较错位</td><td>对标顶级工作室视觉</td><td>对标固定范围可交付的半标品卖家</td></tr>
+        <tr><td>18</td><td>AI 能力高估</td><td>全自动生成不审</td><td>标注 AI 辅助段；人保留目标函数与终检</td></tr>
+        <tr><td>19</td><td>目标漂移</td><td>想做成大而全建站公司</td><td>一句话：固定范围作品集可点页验证单</td></tr>
+        <tr><td>20</td><td>负面自我对话</td><td>「还没准备好接单」</td><td>立刻做一个最小动作：改一页或发一条草稿给自己</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="models" class="wrap">
+  <h2>第八件事：20 个思维模型核对</h2>
+  <div class="grid-2">
+    <div class="card">
+      <ul class="list-tight">
+        <li><strong>第一性原理</strong>：面试官要「点到决策」，不是「拥有网站」。</li>
+        <li><strong>系统思维</strong>：询价→冻结→生产→验收→售后回路。</li>
+        <li><strong>概率思维</strong>：邻近证据≠垂直成交；用 7 日实验估后验。</li>
+        <li><strong>复利思维</strong>：每单沉淀模板与话术，边际成本下降。</li>
+        <li><strong>逆向思维</strong>：先列搞砸条件（越界、不可点、移动端挂）。</li>
+        <li><strong>二阶思维</strong>：低价单带来的评价与流程资产。</li>
+        <li><strong>机会成本</strong>：接无边界全栈=挤占 HMI 作品集主线。</li>
+        <li><strong>边际思维</strong>：第 4、5 个案例页增量收益可能为负。</li>
+        <li><strong>均值回归</strong>：单月爆单不可外推。</li>
+        <li><strong>帕累托</strong>：80% 价值在范围冻结+可点主路径。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <ul class="list-tight">
+        <li><strong>奥卡姆剃刀</strong>：能静态站解决就不上复杂后端。</li>
+        <li><strong>证实偏差</strong>：主动保留「月均 897 元」冷数据。</li>
+        <li><strong>认知偏误</strong>：定价防锚定；交付防禀赋（舍不得砍页）。</li>
+        <li><strong>峰终定律</strong>：Demo 录屏高潮=点到交互；结尾=手机可用。</li>
+        <li><strong>福格 B=MAT</strong>：降低客户提供素材的能力门槛（清单化）。</li>
+        <li><strong>地图≠疆域</strong>：模板预览≠对方素材质量。</li>
+        <li><strong>能力圈</strong>：接视觉+交互展示；不承诺增长/SEO。</li>
+        <li><strong>囚徒困境</strong>：价格战伤害品类信任；用边界差异化。</li>
+        <li><strong>代理问题</strong>：AI 代理优化「好看」可能牺牲「可维护」。</li>
+        <li><strong>反脆弱</strong>：纠纷→增补单产品；失败单→Eval 用例。</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">额外模型：<strong>约束驱动设计</strong>（汽车 HMI 同源）、<strong>服务蓝图</strong>（前后台触点）、<strong>单位经济</strong>（单均人工分钟）。</p>
+</section>
+
+<section id="iters" class="wrap">
+  <h2>第九件事：5 轮去 AI 味迭代</h2>
+  <p class="sub">完整记录见 <a href="iterations/ROUND_LOG.md">iterations/ROUND_LOG.md</a>。视觉参考瑞士编辑排版 / 暖石纸墨 / 工业绿，拒绝紫蓝霓虹。</p>
+  <div class="iters">
+    <div class="iter"><strong>R1</strong> 去掉英雄区三列图标与渐变玻璃；改为非对称编辑排版 + 暖石底。</div>
+    <div class="iter"><strong>R2</strong> 删除「赋能/一站式/打造」套话；数字全部带回证据口径。</div>
+    <div class="iter"><strong>R3</strong> 加入可交互范围计算器，避免静态说明书感。</div>
+    <div class="iter"><strong>R4</strong> 补齐 18 库结构 SVG + 三分支切换，信息可扫读。</div>
+    <div class="iter"><strong>R5</strong> 嵌入三张场景图与浮动信息卡；动效仅 tab/计算器，无无限闪烁。</div>
+  </div>
+</section>
+
+<section id="verify" class="wrap">
+  <h2>第十件事：价值 · 有效性 · 数据如何验证</h2>
+  <p class="sub">本页集中说明——不在前面各页零散标注。</p>
+  <div class="grid-2">
+    <div class="card">
+      <h4>为什么做这个网站</h4>
+      <ul class="list-tight">
+        <li><strong>价值</strong>：把方向 02 的深度研究、范围边界与 GitHub 可借用机制变成可扫读资产，服务 7 日验证与 HMI 作品集展示能力。</li>
+        <li><strong>有效性</strong>：若访客能在 3 分钟内用计算器冻一套范围，并理解「防返工边界」，则结构有效。</li>
+        <li><strong>必要性</strong>：垂直成交样本缺失时，需要公开可核验的方法与邻近证据口径，避免拍脑袋开卖。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>数据如何客观验证</h4>
+      <ul class="list-tight">
+        <li>站点：HTTP 200；核心 CSS/JS/SVG/图片可加载。</li>
+        <li>交互：计算器变更价目；分支 tab 可切换；仓库结构图可打开。</li>
+        <li>业务：7 日询盘数、下单数、退款、平均修改分钟（上架后采集）。</li>
+        <li>技术：同脱敏 Brief 下，单模型 vs 多 Agent 的人工修改时长（需本机 API Key 复现）。</li>
+        <li>负面：记录无询价与纠纷话术，防止确认偏误。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout" style="margin-top:12px">仓库与报告：`report.md` · 本地路径 `/workspace/sidebiz-sites/02-portfolio-web-prototype/` · 计划 Pages：`https://wulinjun007.github.io/sidebiz-02-portfolio-web-prototype/`</div>
+</section>
+
+<footer class="footer wrap">
+  <div>SIDEBIZ 02 · 生成于 2026-12-16（America/Los_Angeles）· 证据未核实项已标明 · 价格均为建议值</div>
+</footer>
+
+<script src="assets-data.js"></script>
+<script src="assets-data-hero-desk.js"></script>
+<script src="assets-data-scope-cards.js"></script>
+<script src="assets-data-delivery-pipeline.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

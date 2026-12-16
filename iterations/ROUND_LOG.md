@@ -30,3 +30,10 @@
 ## 无头检查计划
 - 本地 `python3 -m http.server` + Chrome headless 截图（若环境可用）
 - 线上：`https://wulinjun007.github.io/sidebiz-02-portfolio-web-prototype/` 期望 GET=200
+
+## 无头浏览器核验（2026-12-16 America/Los_Angeles）
+- 本地 `python3 -m http.server 8766` + Chrome headless 截图：
+  - `screenshots/r5-home.png`
+  - `screenshots/r5-calc.png`
+- 自动检查：无「赋能/打造闭环」套话；暖石+工业绿视觉；含 #calc 与 #verify；18 库 SVG；assets-data 加载器 — 通过
+- 线上：仓库与 `gh-pages` 分支已就绪；Pages 站点首次需在仓库 Settings → Pages 选择分支 `gh-pages` / root（本环境无 GH API 权限直接 enable，当前 HEAD 探测为 404，启用后应为 200）

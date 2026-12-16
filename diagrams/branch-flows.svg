@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="three branch flows">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#2f5d50"/></marker>
+  </defs>
+  <rect width="960" height="420" fill="#f7f2e9"/>
+  <text x="24" y="32" font-family="Palatino,serif" font-size="18" font-weight="700" fill="#1b1b1b">统一样题三条分支：正常 / 超时 / 人工退回</text>
+  <!-- normal -->
+  <rect x="24" y="56" width="280" height="340" rx="10" fill="#fff" stroke="#2f5d50"/>
+  <text x="40" y="84" font-size="14" font-weight="700" fill="#2f5d50">A. 正常执行 Normal</text>
+  <text x="40" y="120" font-size="12" fill="#5c574f">1 Brief + 素材入库</text>
+  <text x="40" y="150" font-size="12" fill="#5c574f">2 范围冻结 Scope Freeze</text>
+  <text x="40" y="180" font-size="12" fill="#5c574f">3 IA / 页面生成</text>
+  <text x="40" y="210" font-size="12" fill="#5c574f">4 可点击原型接线</text>
+  <text x="40" y="240" font-size="12" fill="#5c574f">5 Playwright + axe 自检</text>
+  <text x="40" y="270" font-size="12" fill="#5c574f">6 打包交付 Delivery Zip</text>
+  <text x="40" y="310" font-size="12" fill="#1b1b1b">通过：主路径可点 · critical=0</text>
+  <!-- timeout -->
+  <rect x="340" y="56" width="280" height="340" rx="10" fill="#fff" stroke="#b0894a"/>
+  <text x="356" y="84" font-size="14" font-weight="700" fill="#b0894a">B. 模型超时 Timeout</text>
+  <text x="356" y="120" font-size="12" fill="#5c574f">1 生成任务超时</text>
+  <text x="356" y="150" font-size="12" fill="#5c574f">2 耐久队列重试 (Trigger)</text>
+  <text x="356" y="180" font-size="12" fill="#5c574f">3 从 Checkpointer 恢复</text>
+  <text x="356" y="210" font-size="12" fill="#5c574f">4 降级：模板骨架填充</text>
+  <text x="356" y="240" font-size="12" fill="#5c574f">5 标注「AI 未完成段」</text>
+  <text x="356" y="270" font-size="12" fill="#5c574f">6 人工补齐后继续验收</text>
+  <text x="356" y="310" font-size="12" fill="#1b1b1b">通过：无静默失败 · 可恢复</text>
+  <!-- reject -->
+  <rect x="656" y="56" width="280" height="340" rx="10" fill="#fff" stroke="#a65a3a"/>
+  <text x="672" y="84" font-size="14" font-weight="700" fill="#a65a3a">C. 人工退回 Reject</text>
+  <text x="672" y="120" font-size="12" fill="#5c574f">1 客户越界改需求</text>
+  <text x="672" y="150" font-size="12" fill="#5c574f">2 对照冻结清单拒绝</text>
+  <text x="672" y="180" font-size="12" fill="#5c574f">3 生成增补报价单</text>
+  <text x="672" y="210" font-size="12" fill="#5c574f">4 不改已验收路径</text>
+  <text x="672" y="240" font-size="12" fill="#5c574f">5 新范围重新冻结</text>
+  <text x="672" y="270" font-size="12" fill="#5c574f">6 记录纠纷规避话术</text>
+  <text x="672" y="310" font-size="12" fill="#1b1b1b">通过：边界不被冲垮</text>
+</svg>
